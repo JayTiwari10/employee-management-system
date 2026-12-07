@@ -1,0 +1,40 @@
+### Login
+
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "[jay@example.com](mailto:jay@example.com)",
+  "password": "YOUR_PASSWORD_HERE"
+}
+
+### Register
+
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "[jay2@example.com](mailto:jay2@example.com)",
+  "password": "YOUR_PASSWORD_HERE"
+}
+### Login
+
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "[jay2@example.com](mailto:jay2@example.com)",
+  "password": "YOUR_PASSWORD_HERE"
+}
+### Test JWT Token
+GET http://localhost:8080/api/employees
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Get Employees Without Token
+
+GET http://localhost:8080/api/employees
+
+### Test Invalid JWT
+
+GET http://localhost:8080/api/employees
+Authorization: Bearer invalid123
